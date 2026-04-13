@@ -2,7 +2,7 @@
 name: proposal-writer
 description: Write the technical section of engineering proposals. Use when asked to write, draft, or work on a technical proposal.
 disable-model-invocation: true
-allowed-tools: Read WebFetch Bash(git clone *) Bash(git checkout *)
+allowed-tools: Read Grep Glob WebFetch Bash(git clone *) Bash(git checkout *)
 argument-hint: [confluence-url]
 ---
 
@@ -41,7 +41,9 @@ Some general tips and tricks:
 ## Instructions
 You must perform the next steps automatically, without me asking you to.
 1. The proposal to work on is: $ARGUMENTS. If no URL was provided, ask the user for the Confluence link. Read the existing content.
-2. Ask the user for the links to the relevant repos. Make a local checkout and get familiar with the code.
+2. Identify the relevant repos from the proposal content. Our repos are on GitHub under the `viaduct-ai` organization.
+   Clone each relevant repo locally and explore the codebase to understand the existing architecture.
+   If you cannot determine which repos are relevant, ask the user.
 3. Read the previous proposals in Confluence (instructions below) to get familiar with the style and pull them into context.
 4. Read that WIP proposal file to know what features the proposal will build. This is the proposal we'll be working on.
    At this point the proposal should already include the Product Requirements section and UI Design section, if applicable.
