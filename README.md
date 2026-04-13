@@ -18,6 +18,16 @@ Guides Claude through the full proposal-writing workflow:
 - [Claude Code](https://claude.ai/code)
 - MCP Atlassian integration configured (for Confluence access)
 
+### Setting up the Atlassian MCP
+
+The skill uses the Atlassian MCP to read and write Confluence pages. Set it up once with:
+
+```bash
+claude mcp add --transport http atlassian https://mcp.atlassian.com/v1/sse
+```
+
+You'll be prompted to authenticate with your Atlassian account. This only needs to be done once.
+
 ## Installation
 
 ```bash
