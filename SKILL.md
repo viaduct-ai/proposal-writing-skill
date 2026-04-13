@@ -13,7 +13,7 @@ We are using proposals to align on what we are building and how, before the engi
 Proposals contain these main sections:
 1. Product Requirements: The input requirements for the proposal. The proposal will build a feature that satisfies these requirements. A PM usually writes these beforehand.
 2. UI Design: The UI design for the feature, if applicable. This is usually a link to the Figma design. The technical part of the proposal will need to support this design. 
-3. Technical Proposal: The technical part of the proposal. This is what you will write.
+3. Technical Proposal: The technical part of the proposal. This section is what you will focus on writing.
 
 Technical Proposal needs to:
 - Outline the changes that need to be made to the API, UI, and Python AI agents.
