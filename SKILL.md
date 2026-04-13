@@ -52,6 +52,11 @@ You must perform the next steps automatically, without me asking you to.
 5. Brainstorm about the technical implementation options. Try to present me with a few options, and we'll pick the right approach together.
    Point out the pros and the cons of your suggested options, ask me followup questions, and together we'll decide on the best approach.
 6. Write the technical part of the proposal.
+7. (Optional) If the proposal has enough implementation detail to break down, add a Roadmap section that divides the work into packages. Each work package should:
+   - Be clearly defined and small enough to be reviewed independently
+   - Be as decoupled from other work packages as possible
+   - Explicitly document dependencies on other work packages
+   - List any deployment requirements (e.g. migrations, config changes, infra) needed before or alongside it
 
 ## Local Draft and Confluence Sync
 
