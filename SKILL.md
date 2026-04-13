@@ -53,6 +53,18 @@ You must perform the next steps automatically, without me asking you to.
    Point out the pros and the cons of your suggested options, ask me followup questions, and together we'll decide on the best approach.
 6. Write the technical part of the proposal.
 
+## Local Draft and Confluence Sync
+
+To avoid slow round-trips to Confluence on every edit, maintain a local draft of the proposal in `proposal_draft.md` in the current working directory.
+
+- All edits during the discussion (wording tweaks, section updates, new content) are made to the local file only.
+- Push to Confluence only when:
+  - The user explicitly asks to sync or publish, or
+  - The conversation is wrapping up or moving to a clearly different topic.
+- When pushing, always push the full local draft as the new Confluence page body — do not push partial updates.
+- After pushing, confirm to the user that the page has been updated.
+- Add `proposal_draft.md` to `.gitignore` if a `.gitignore` is present in the working directory.
+
 ## Context
 When writing a proposal, you need to consider previous proposals and existing codebase.
 
